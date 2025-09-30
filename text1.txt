@@ -1,0 +1,7 @@
+10	
+Training_AdvanceDockerwithK8S_StudentG4_1	
+10.0.1.13	
+52.221.238.174	
+Master	
+ubuntu	
+ssh -i "docker_lab.pem" ubuntu@	52.221.238.174
